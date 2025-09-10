@@ -1,0 +1,124 @@
+*{
+    margin: 0px;
+    box-sizing: border-box;
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 10%;
+    z-index: 1;
+    position: fixed;
+    width: 100%;
+    background-color: rgb(242, 247, 248);
+    backdrop-filter: blur(10px);
+
+
+
+}
+#logo{
+    font-size: 2rem;
+    text-decoration: none;
+}
+#check{
+    display: none;
+}
+.icons{
+    font-size: 2rem;
+    color: aliceblue;
+    cursor: pointer;
+    display: none;
+}
+.links{
+    font-size: 1.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 2.5rem;
+}
+#banner{
+    height: 300px;
+    background-image: url(https://kondodyhotels.com/images/resorts/haze-kites/haze-kites-banner-01.jpg);
+    background-size: contain;
+    background-attachment: fixed;
+}
+#head1{
+    text-align: center;
+    color: rgb(16, 216, 66);
+    font-size: 50px;
+}
+.group{
+    font-size: 20px;
+    line-height: 1.25;
+
+}
+.container{
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.item{
+    width: 300px;
+
+}
+img{
+    margin-right: 0px;
+    margin-left: 0px;
+    width: 450px;
+    height: 300px;
+}
+/* responsive */
+
+@media(max-width:800px)  {
+    .icons{
+        display: inline-flex;
+    }
+    #cancel{
+        display: none;
+    }
+    #check:checked ~.icons #menu{
+        display: none;
+    }
+        #check:checked ~.icons #menu{
+            display: inline-flex;
+
+        }
+                #check:checked ~.navbar{
+                    display: block;
+                }
+} 
+/* responsive */ 
+{
+    .navbar{
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0px;
+        background-color: aliceblue;
+        width: 100%;
+        height: fit-content;
+    }
+    .links{
+     display: block;
+     text-align: center;
+     font-size: 1rem;
+     margin: 1.5rem 0px;   
+    }
+}
+
+@media(min-width:641px) and (max-width:1006px){
+#head1{
+    color: aqua;
+}    
+}
+@media (max-width:640px){
+    #head1{
+        text-align: left;
+        color: rgb(35, 199, 20);
+    }
+    .group{
+        font-size: 25px;
+        line-height: 1.5;
+    }
+   
+}
